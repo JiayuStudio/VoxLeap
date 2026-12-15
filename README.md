@@ -6,9 +6,9 @@
 
 声跃想让你在浏览列表时随时改变主意。说“停”时，手机应立即停止滚动。说“第二个”时，声跃应当根据停下来后屏幕上实际可见的内容选择目标。
 
-**当前进度 · 2026-12-16**　0.0.1 真机原型完成三轮跨应用点击和短时后台收音。Amoo 打开声跃时返回 40002。暂无公开安装包。
+**2026-12-16 · 声跃 0.0.2**　固定样式下随机排列八个相似按钮，节点、节点加手势、视觉模板三组各 100 次均在 200 ms 内首次点对。视觉组 P95 为 140.44 ms。Amoo 唤起仍返回 40002，暂无公开安装包。
 
-[阶段一实测](PHASE1.md) · [开发顺序与进度](PROGRESS.md) · [可行性研究](FEASIBILITY.md) · [了解延迟测试](BENCHMARK.md) · [StepX Neo 研究所](https://github.com/JiayuStudio/stepx-neo-lab#stepx-neo-开发研究)
+[第二阶段实测与适用范围](PHASE2.md) · [阶段一实测](PHASE1.md) · [开发顺序与进度](PROGRESS.md) · [可行性研究](FEASIBILITY.md) · [了解延迟测试](BENCHMARK.md) · [StepX Neo 研究所](https://github.com/JiayuStudio/stepx-neo-lab#stepx-neo-开发研究)
 
 ## 设计目标
 
@@ -19,6 +19,6 @@
 
 ## 下一步
 
-用随机位置、相似文字和无目标页面测试首次点击，再单独验证纯视觉定位。**200 ms 是从新画面实际呈现到首次正确点击的目标，尚无这项实测值。**
+验证离线中文语音、滚动打断和不同字体及主题下的视觉定位。当前成绩不含语音识别时间。
 
 交互设计参考 [Freefall](https://github.com/walidboulanouar/freefall) 的实时语音、屏幕感知和工具调用流程。声跃针对 Neo 从零实现。
