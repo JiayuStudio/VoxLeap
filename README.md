@@ -6,9 +6,9 @@
 
 声跃想让你在浏览列表时随时改变主意。说“停”时，手机应立即停止滚动。说“第二个”时，声跃应当根据停下来后屏幕上实际可见的内容选择目标。
 
-**2026-12-16 · 声跃**　0.0.4 已移植 Freefall 部分快捷口令逻辑。断开主机 ADB 服务后，StepX Neo 独立处理同一组合成口令三轮，30/30 条有对应的列表绘制变化。停止从话音结束到最后位移的中位数为 264 ms，仍需真人复测。暂无公开安装包。
+**2026-12-16 · 声跃**　0.0.5 在 StepX Neo 上测试个人停止词检测。独立合成口播三轮确认生效 22/30，起声后 200 ms 内生效 0/30，话音结束后 200 ms 内生效 20/30。仍有漏停和误停，Amoo 唤起返回 40002。暂无公开安装包。
 
-[Freefall 核心移植实验](FREEFALL.md) · [第三阶段语音实测](PHASE3.md) · [第二阶段实测与适用范围](PHASE2.md) · [阶段一实测](PHASE1.md) · [开发顺序与进度](PROGRESS.md) · [可行性研究](FEASIBILITY.md) · [了解延迟测试](BENCHMARK.md) · [StepX Neo 研究所](https://github.com/JiayuStudio/stepx-neo-lab#stepx-neo-开发研究)
+[3.6 语音实测](PHASE36.md) · [Freefall 核心移植实验](FREEFALL.md) · [第三阶段语音实测](PHASE3.md) · [第二阶段实测与适用范围](PHASE2.md) · [阶段一实测](PHASE1.md) · [开发顺序与进度](PROGRESS.md) · [可行性研究](FEASIBILITY.md) · [了解延迟测试](BENCHMARK.md) · [StepX Neo 研究所](https://github.com/JiayuStudio/stepx-neo-lab#stepx-neo-开发研究)
 
 ## 设计目标
 
@@ -19,6 +19,6 @@
 
 ## 下一步
 
-降低停止延迟，复测真人口令、连续纠正和误触发。Amoo 唤起仍待解决。
+先减少轻声漏停和近音误停，再用真人口令复测。继续核实 Amoo 唤起条件。
 
 交互设计参考 [Freefall](https://github.com/walidboulanouar/freefall) 的实时语音、屏幕感知和工具调用流程。声跃针对 Neo 从零实现。
