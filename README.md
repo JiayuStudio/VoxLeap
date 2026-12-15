@@ -8,7 +8,7 @@
 
 **当前进度 · 2026-12-16**　已完成首轮技术调研和测试方案设计。尚无可安装版本，真机性能待测。
 
-[查看开发进度](PROGRESS.md) · [了解延迟测试](BENCHMARK.md) · [StepX Neo 研究所](https://github.com/JiayuStudio/stepx-neo-lab#stepx-neo-开发研究)
+[开发顺序与进度](PROGRESS.md) · [可行性研究](FEASIBILITY.md) · [了解延迟测试](BENCHMARK.md) · [StepX Neo 研究所](https://github.com/JiayuStudio/stepx-neo-lab#stepx-neo-开发研究)
 
 ## 设计目标
 
@@ -17,8 +17,8 @@
 - **看清目标再执行**　优先读取屏幕控件，遇到自绘按钮时再用文字和图标识别。页面变化后重新确认目标。
 - **独立运行**　日常使用无需电脑或 ADB。计划支持从 Amoo 唤起，具体调用方式待真机验证。
 
-## 第一个实验
+## 第一轮真机实验
 
-先让测试页在随机位置显示一个带有指定文字的按钮，记录它首次出现到应用收到正确点击之间的时间。目标为 **200 ms**。测试会同时公开首次命中率、误点、超时和延迟分布。
+先确认声跃能在断开 ADB 后操作另一个测试应用，并对比手动启动和 Amoo 唤起后的收音情况。随后让测试页随机显示按钮，分别测量读取控件和只看画面时的首次正确点击。**200 ms 是目标，尚无实测值。**
 
 交互设计参考 [Freefall](https://github.com/walidboulanouar/freefall) 的实时语音、屏幕感知和工具调用流程。声跃针对 Neo 从零实现。
