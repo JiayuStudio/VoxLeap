@@ -6,9 +6,9 @@
 
 声跃想让你在浏览列表时随时改变主意。说“停”时，手机应立即停止滚动。说“第二个”时，声跃应当根据停下来后屏幕上实际可见的内容选择目标。
 
-**2026-12-16 · 声跃 0.0.2**　固定样式下随机排列八个相似按钮，节点、节点加手势、视觉模板三组各 100 次均在 200 ms 内首次点对。视觉组 P95 为 140.44 ms。Amoo 唤起仍返回 40002，暂无公开安装包。
+**2026-12-16 · 声跃**　0.0.3 在 StepX Neo 上用合成中文口令测试连续滚动、停止与反向微调。原始增益下，30 条中识别正确 27 条，画面可独立确认 25 条，起声到生效中位数 774 ms。单字“停”漏听 3/6，Amoo 唤起仍返回 40002。暂无公开安装包。
 
-[第二阶段实测与适用范围](PHASE2.md) · [阶段一实测](PHASE1.md) · [开发顺序与进度](PROGRESS.md) · [可行性研究](FEASIBILITY.md) · [了解延迟测试](BENCHMARK.md) · [StepX Neo 研究所](https://github.com/JiayuStudio/stepx-neo-lab#stepx-neo-开发研究)
+[第三阶段语音实测](PHASE3.md) · [第二阶段实测与适用范围](PHASE2.md) · [阶段一实测](PHASE1.md) · [开发顺序与进度](PROGRESS.md) · [可行性研究](FEASIBILITY.md) · [了解延迟测试](BENCHMARK.md) · [StepX Neo 研究所](https://github.com/JiayuStudio/stepx-neo-lab#stepx-neo-开发研究)
 
 ## 设计目标
 
@@ -19,6 +19,6 @@
 
 ## 下一步
 
-验证离线中文语音、滚动打断和不同字体及主题下的视觉定位。当前成绩不含语音识别时间。
+先改善短词停止检测，复测真人口令、连续纠正和误触发，继续核实 Amoo 的准入条件。
 
 交互设计参考 [Freefall](https://github.com/walidboulanouar/freefall) 的实时语音、屏幕感知和工具调用流程。声跃针对 Neo 从零实现。
