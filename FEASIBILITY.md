@@ -2,9 +2,9 @@
 
 [项目首页](README.md) · [开发顺序](PROGRESS.md) · [测试方案](BENCHMARK.md)
 
-**研究日期为 2026-12-16，目标设备仅限 StepX Neo。** 首版优先验证离线短指令和可见目标。现有资料支持开展原型实验，尚不能据此给出 Neo 上的成功率或响应速度。
+**研究日期为 2026-12-16，目标设备仅限 StepX Neo。** 首版优先验证离线短指令和可见目标。[首轮真机记录](PHASE1.md)已覆盖独立点击、短时收音和 Amoo 唤起。尚无随机目标基准数据。
 
-## 先验证两条独立路径
+## 两条独立路径的验证设计
 
 **手机能否自己执行动作？** 在 Neo 上安装声跃和独立测试应用，由用户启用无障碍服务。断开调试连接后，让声跃在另一应用中先点击一个已知控件，再换成随机目标。第一次只验证执行权限。实际计时从随机实验开始。
 
@@ -16,7 +16,7 @@
 | --- | --- | --- |
 | 跨应用点击 | [Android 无障碍服务](https://developer.android.com/reference/android/accessibilityservice/AccessibilityService)支持读取窗口与派发手势。[节点点击](https://developer.android.com/reference/android/view/accessibility/AccessibilityNodeInfo.AccessibilityAction#ACTION_CLICK)与坐标手势需分开测量 | 对无可用节点的页面试视觉定位。若系统不允许执行手势，视觉识别本身无法解决点击权限 |
 | 纯视觉 | [MediaProjection](https://developer.android.com/media/grow/media-projection)需要每次会话获得授权。只分享单个窗口时看不到其他应用 | 先测授权后的首帧和帧间隔，再加图标与 OCR。无法读取的画面暂停操作，不沿用旧坐标 |
-| Amoo 唤起 | [通用原子能力](https://studio.stepx.com/connectors/ic_atomic_472)描述了按名称或指定 Activity 打开应用。尚未确认任意参数和回传能力 | 保留独立启动入口。先验证从 Amoo 进入控制会话，再评估是否可委托单次动作 |
+| Amoo 唤起 | [通用原子能力](https://studio.stepx.com/connectors/ic_atomic_472)描述了按名称或指定 Activity 打开应用。本次声跃测试包遇到错误 40002，参数与回传尚未验证 | 保留独立启动入口。先验证从 Amoo 进入控制会话，再评估是否可委托单次动作 |
 | 实时收音 | [录音连接器](https://studio.stepx.com/connectors/ic_atomic_990003)列出录音控制，未见实时音频订阅。[Android 音频共享](https://developer.android.com/media/platform/sharing-audio-input)可能让录音进程收到静音 | 让声跃在可见界面获得授权并启动[麦克风前台服务](https://developer.android.com/develop/background-work/services/fgs/service-types#microphone)，等待有效声音后再提示可说话 |
 | 离线中文操控 | [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)支持关键词检测和流式识别。适合先比较“停”的快速检测与完整转写 | 先分析漏停、同音词、序号和指代错误，分别优化识别、词典和状态记录，避免把定位错误归因于语音 |
 | 可选云端能力 | [Step Plan 语音接口](https://platform.stepfun.com/docs/zh/step-plan/integrations/audio-api.md)提供实时会话与转写。账户权益、网络延迟和实际效果待测 | 独立评估，基础操控无需配置云端密钥。离线成绩不混入联网结果 |
