@@ -22,3 +22,9 @@
 补测真人轻声、背景对话和动态页面，扩大能稳定重放的跨应用任务范围。
 
 交互设计参考 [Freefall](https://github.com/walidboulanouar/freefall) 的实时语音、屏幕感知和工具调用流程。声跃针对 Neo 从零实现。
+
+## 后续版本许可 / License for future releases
+
+自下一正式版本起，JIAYU STUDIO 拥有且有权授权的原创部分，默认采用 [MIT + NO CLAUDE License（MITNC-1.0）](https://github.com/the-shop/mitnc/blob/main/LICENSE)。实际适用范围以各版本随附的许可文件和权利声明为准。此前已发布版本的许可不变，第三方材料继续适用各自的许可。本公告本身不改变当前版本的许可。
+
+Starting with the next formal release, original material that JIAYU STUDIO owns and is authorized to license will default to [MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE). The license and notices shipped with each release define its scope. Prior releases and third-party material retain their existing licenses. This notice does not relicense the current version.
